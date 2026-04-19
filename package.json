@@ -1,0 +1,19 @@
+{
+  "name": "pi-agent",
+  "version": "0.1.0",
+  "description": "PI agent — prospect intelligence agent for Basanite",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "pi-agent": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "commander": "^12.0.0",
+    "ws": "^8.18.0"
+  }
+}
